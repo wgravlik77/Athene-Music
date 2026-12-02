@@ -1,0 +1,6 @@
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@color/midnight_launcher_background</item>
+        <item name="android:windowBackground">@color/midnight_launcher_background</item>
+    </style>
+</resources>

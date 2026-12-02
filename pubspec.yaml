@@ -1,0 +1,43 @@
+name: athene
+description: An offline player for your own music.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+  flutter: '>=3.44.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audio_service: ^0.18.19
+  audio_session: ^0.2.4
+  drift: ^2.35.4
+  drift_flutter: ^0.3.1
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.1.4
+  just_audio: ^0.10.6
+  path_provider: ^2.1.6
+  synchronized: ^3.4.0
+  file_picker: ^13.4.1
+  flutter_svg: ^2.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.7.0
+  drift_dev: ^2.35.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/branding/athene-media-art.png
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf
+
